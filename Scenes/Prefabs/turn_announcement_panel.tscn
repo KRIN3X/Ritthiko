@@ -1,0 +1,61 @@
+[gd_scene load_steps=4 format=3 uid="uid://cspge7k4etr1j"]
+
+[ext_resource type="StyleBox" uid="uid://bleb0cia8y0v" path="res://Resources/Themes/military_style_box_flat.tres" id="1_kvlp6"]
+
+[sub_resource type="SystemFont" id="SystemFont_laiki"]
+font_names = PackedStringArray("Agency FB")
+subpixel_positioning = 0
+
+[sub_resource type="SystemFont" id="SystemFont_7uomp"]
+subpixel_positioning = 0
+
+[node name="Turn_announcement_Panel" type="Panel"]
+anchors_preset = -1
+anchor_left = 0.379167
+anchor_top = 0.246296
+anchor_right = 0.670833
+anchor_bottom = 0.485185
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(283.999, 114)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = ExtResource("1_kvlp6")
+
+[node name="Title_Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.998214
+anchor_bottom = 0.434164
+theme_override_styles/panel = ExtResource("1_kvlp6")
+metadata/_edit_use_anchors_ = true
+
+[node name="Title_Label" type="Label" parent="Title_Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.365897, 0.562772, 1, 1)
+theme_override_fonts/font = SubResource("SystemFont_laiki")
+theme_override_font_sizes/font_size = 60
+text = "TOCCA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Content_Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0517855
+anchor_top = 0.533808
+anchor_right = 0.957143
+anchor_bottom = 0.828937
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 3
+theme_override_fonts/font = SubResource("SystemFont_7uomp")
+theme_override_font_sizes/font_size = 45
+text = "Nome Giocatore"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true

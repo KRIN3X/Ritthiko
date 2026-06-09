@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://ohset43ia3nl"]
+
+[ext_resource type="Texture2D" uid="uid://dsq74p78fpwbh" path="res://Resources/Icons/card.png" id="1_m8658"]
+
+[node name="Card" type="TextureRect"]
+custom_minimum_size = Vector2(150, 200)
+offset_right = 407.0
+offset_bottom = 540.0
+texture = ExtResource("1_m8658")
+expand_mode = 1
+stretch_mode = 5

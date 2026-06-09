@@ -1,0 +1,53 @@
+[gd_scene load_steps=5 format=3 uid="uid://c67ykfk5x7hks"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jiayw"]
+bg_color = Color(0.133333, 0.133333, 0.133333, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6hs5i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tbf47"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cen6j"]
+
+[node name="Card" type="Panel"]
+custom_minimum_size = Vector2(150, 200)
+
+[node name="Territory_name_Label" type="Label" parent="."]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.255
+grow_horizontal = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_jiayw")
+text = "Nome del Territorio"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Troop_TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.255
+anchor_right = 1.0
+anchor_bottom = 1.005
+grow_horizontal = 2
+grow_vertical = 0
+expand_mode = 1
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/focus = SubResource("StyleBoxEmpty_6hs5i")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_tbf47")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_cen6j")
+flat = true

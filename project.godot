@@ -1,0 +1,50 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Ritthiko!"
+config/version="0.8"
+run/main_scene="res://Scenes/Main Scene.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+boot_splash/bg_color=Color(0.635294, 0.521569, 0.282353, 1)
+boot_splash/fullsize=false
+boot_splash/image="res://Ritthiko.png"
+config/icon="res://icon.svg"
+boot_splash/minimum_display_time=50
+
+[audio]
+
+buses/default_bus_layout=""
+
+[autoload]
+
+objective="*res://Scripts/Objective.gd"
+NetworkManager="*res://Scripts/NetworkManager.gd"
+
+[display]
+
+window/size/viewport_width=2220
+window/size/viewport_height=1080
+window/stretch/mode="canvas_items"
+
+[dotnet]
+
+project/assembly_name="Ritthiko!"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://i18n/translations.en.translation", "res://i18n/translations.it.translation")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

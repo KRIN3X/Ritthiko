@@ -1,0 +1,70 @@
+key,en,it
+UI_CREATE_MATCH,Create Match,Crea Partita
+UI_JOIN,Join,Unisciti
+UI_JOINING,Joining...,Connessione...
+UI_ENTER_NAME,Enter Name,Inserisci Nome
+UI_LOBBY_CODE,Lobby Code,Codice Lobby
+UI_START,Start,Startare
+UI_EXIT,Exit,Uscire
+UI_PLAYERS,Players,Giocatori
+UI_SPECTATORS,Spectators,Spettatori
+UI_CHAT,Chat,Chat
+UI_CLOSE,Close,Chiudi
+UI_KICK,Kick,KARATE KICK
+UI_ROOM_CODE_PREFIX,Room code:,Codice stanza:
+UI_JOINED_LOBBY_SUFFIX,joined the lobby,si è unito alla lobby
+UI_LOBBY_FULL,Lobby is full (maximum 6 players).,La lobby è piena (massimo 6 giocatori).
+UI_GAME_STARTING,[b][color=gold]Game is starting...[/color][/b] Preparing the board!,[b][color=gold]La partita sta iniziando...[/color][/b] Preparando la plancia!
+GAME_PHASE_TITLE,Phase,Fase
+GAME_INITIAL_PLACEMENT,Initial placement,Rinforzamento iniziale
+GAME_TURN_TITLE,TURN,TURNO
+GAME_CYCLE_LINE,"----- Cycle: %d -----","----- Ciclo: %d -----"
+GAME_INCOME_LINE,"%s -> +%d reinforcements (territories:%d + regions:%d)","%s -> +%d rinforzi (territori:%d + regioni:%d)"
+GAME_INVASION_SUCCESS,"%s successfully invaded %s from %s","%s ha invaso con successo %s da %s"
+GAME_DICE_OUTCOME_LINE,"[color=%s][%s][/color] rolled [color=orange]%s[/color] vs [color=%s][%s][/color] rolled [color=dodger_blue]%s[/color]","[color=%s][%s][/color] ha tirato [color=orange]%s[/color] vs [color=%s][%s][/color] ha tirato [color=dodger_blue]%s[/color]"
+GAME_PLAYER_ELIMINATED,"Player [color=orange]Eliminated[/color] from the match: %s","Giocatore [color=orange]Eliminato[/color] dalla Partita: %s"
+GAME_ELIMINATED_TITLE,ELIMINATED,ELIMINATO
+GAME_CARD_PLAYED,"%s played cards with %s (%s reinforcements)%s","%s gioca la sua carta con %s (%s rinforzi)%s"
+GAME_WINNER_OBJECTIVE,"WINNER'S OBJECTIVE: %s","OBIETTIVO DEL VINCITORE: %s"
+
+# Game board HUD
+UI_OBJECTIVE_TITLE,OBJECTIVE,OBIETTIVO
+UI_LEGEND,LEGEND,LEGENDA
+UI_AVAILABLE_REINFORCEMENTS,AVAILABLE REINFORCEMENTS,RINFORZI DISPONIBILI
+UI_ACTIVE_TROOPS,ACTIVE TROOPS,TRUPPE ATTIVE
+UI_TERRITORIES,TERRITORIES,TERRITORI
+UI_LEAVE,LEAVE,ESCI
+UI_END_TURN,END TURN,FINE TURNO
+UI_TRANSFER,RELOCATE,RILOCARE
+UI_HIDE,Hide,Nascondi
+UI_SHOW,Show,Mostra
+UI_WRITE_MESSAGE,Write message here,Scrivi un messaggio qui
+UI_CONFIRM,Confirm,Conferma
+UI_END_TURN_CONFIRM,Are you sure you want to end your turn?,Sei sicuro di voler finire il turno?
+UI_EXIT_MATCH_CONFIRM,Are you sure you want to leave the match?,Sei sicuro di voler uscire dalla partita?
+UI_MOVE_TROOPS,Troops to move,Truppe da spostare
+UI_ATTACK_AGAIN,Attack again,Attacca ancora
+
+# Cards window / dice panel / endgame
+UI_REDEEM,Redeem,Riscattare
+UI_CANCEL,Cancel,Annulla
+UI_GAME_OVER,Game Over,Fine Gioco
+UI_WINNER,Winner,Vincitore
+UI_CARDS_COMBOS,"[3 Cannons → 4 troops]\n\n[3 Infantry → 6 troops]\n\n[3 Cavalry → 8 troops]\n\n[1 Infantry + 1 Cannon + 1 Cavalry → 10 troops]\n\n[1 Joker + 2 identical cards → 12 troops]","[3 Cannoni → 4 armate]\n\n[3 Fanti → 6 armate]\n\n[3 Cavalieri → 8 armate]\n\n[1 Fante + 1 Cannone + 1 Cavaliere → 10 armate]\n\n[1 Jolly + 2 Carte Uguali → 12 armate]"
+
+# Objectives
+OBJ_0,"Conquer 18 territories, each with at least 2 troops.","Conquistare 18 territori presidiandoli con almeno due armate ciascuno"
+OBJ_1,"Conquer 24 territories.","Conquistare 24 territori"
+OBJ_2,"Conquer all of North America and Africa.","Conquistare la totalità del Nord America e dell'Africa"
+OBJ_3,"Conquer all of North America and Oceania.","Conquistare la totalità del Nord America e dell'Oceania"
+OBJ_4,"Conquer all of Asia and South America.","Conquistare la totalità dell'Asia e del Sud America"
+OBJ_5,"Conquer all of Asia and Africa.","Conquistare la totalità dell'Asia e dell'Africa"
+OBJ_6,"Conquer all of Europe, all of South America, and one additional continent of your choice.","Conquistare la totalità dell'Europa, del Sud America e di un terzo continente a scelta"
+OBJ_7,"Conquer all of Europe, all of Oceania, and one additional continent of your choice.","Conquistare la totalità dell'Europa, dell'Oceania e di un terzo continente a scelta"
+OBJ_8,"Eliminate the BLUE army. If blue is not in the match, if blue is your own color, or if the last blue army is eliminated by another player, your objective becomes: Conquer 24 territories.","Distruggere completamente l'armata BLUE Se le armate non sono presenti nel gioco, se l'armata che andrebbe distrutta è la propria o se l'ultima armata viene distrutta da un altro giocatore, l'obiettivo diventa conquistare 24 territori"
+OBJ_9,"Eliminate the YELLOW army. If yellow is not in the match, if yellow is your own color, or if the last yellow army is eliminated by another player, your objective becomes: Conquer 24 territories.","Distruggere completamente l'armata GIALLA Se le armate non sono presenti nel gioco, se l'armata che andrebbe distrutta è la propria o se l'ultima armata viene distrutta da un altro giocatore, l'obiettivo diventa conquistare 24 territori"
+OBJ_10,"Eliminate the RED army. If red is not in the match, if red is your own color, or if the last red army is eliminated by another player, your objective becomes: Conquer 24 territories.","Distruggere completamente l'armata ROSSO Se le armate non sono presenti nel gioco, se l'armata che andrebbe distrutta è la propria o se l'ultima armata viene distrutta da un altro giocatore, l'obiettivo diventa conquistare 24 territori"
+OBJ_11,"Eliminate the GREEN army. If green is not in the match, if green is your own color, or if the last green army is eliminated by another player, your objective becomes: Conquer 24 territories.","Distruggere completamente l'armata VERDE Se le armate non sono presenti nel gioco, se l'armata che andrebbe distrutta è la propria o se l'ultima armata viene distrutta da un altro giocatore, l'obiettivo diventa conquistare 24 territori"
+OBJ_12,"Eliminate the BLACK army. If black is not in the match, if black is your own color, or if the last black army is eliminated by another player, your objective becomes: Conquer 24 territories.","Distruggere completamente l'armata NERO Se le armate non sono presenti nel gioco, se l'armata che andrebbe distrutta è la propria o se l'ultima armata viene distrutta da un altro giocatore, l'obiettivo diventa conquistare 24 territori"
+OBJ_13,"Eliminate the PURPLE army. If purple is not in the match, if purple is your own color, or if the last purple army is eliminated by another player, your objective becomes: Conquer 24 territories.","Distruggere completamente l'armata VIOLA Se le armate non sono presenti nel gioco, se l'armata che andrebbe distrutta è la propria o se l'ultima armata viene distrutta da un altro giocatore, l'obiettivo diventa conquistare 24 territori"
+

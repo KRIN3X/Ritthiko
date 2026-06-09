@@ -1,0 +1,185 @@
+[gd_scene load_steps=9 format=3 uid="uid://s1vxf2xbiif2"]
+
+[ext_resource type="Texture2D" uid="uid://bqb7v4mivjaj8" path="res://Resources/Icons/military.png" id="1_4crd3"]
+[ext_resource type="Script" uid="uid://susdqkadmawu" path="res://Scripts/GamePlayerInfoPanelHandler.gd" id="1_5ddg5"]
+[ext_resource type="Texture2D" uid="uid://dj3hy66l64u66" path="res://Resources/Icons/commander.png" id="1_a4wj1"]
+[ext_resource type="Texture2D" uid="uid://l535labhee12" path="res://Resources/Icons/territory.png" id="2_c6pk2"]
+[ext_resource type="Texture2D" uid="uid://d2cueuia2fo4a" path="res://Resources/Icons/invertedIcon.png" id="3_centerpoint_icon"]
+
+[sub_resource type="Theme" id="Theme_compact_player_info"]
+default_font_size = 16
+Label/font_sizes/font_size = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel_bg"]
+bg_color = Color(0.15, 0.15, 0.15, 0.85)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.35, 0.35, 0.35, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_turn_glow"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 0.85)
+corner_radius_top_left = 999
+corner_radius_top_right = 999
+corner_radius_bottom_right = 999
+corner_radius_bottom_left = 999
+shadow_color = Color(1, 0.9, 0.2, 0.55)
+shadow_size = 10
+
+[node name="player_info_panel" type="Panel"]
+custom_minimum_size = Vector2(145, 145)
+anchors_preset = -1
+anchor_left = 0.467568
+anchor_top = 0.419444
+anchor_right = 0.546847
+anchor_bottom = 0.553703
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme = SubResource("Theme_compact_player_info")
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel_bg")
+script = ExtResource("1_5ddg5")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+custom_minimum_size = Vector2(140, 140)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="TopRow" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.0
+theme_override_constants/separation = 10
+
+[node name="StatsVBox" type="VBoxContainer" parent="VBoxContainer/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+
+[node name="TerritoriesRow" type="HBoxContainer" parent="VBoxContainer/TopRow/StatsVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 4
+alignment = 2
+
+[node name="Value" type="Label" parent="VBoxContainer/TopRow/StatsVBox/TerritoriesRow"]
+custom_minimum_size = Vector2(26, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 25
+text = "0"
+horizontal_alignment = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/TopRow/StatsVBox/TerritoriesRow"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("2_c6pk2")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="ReinforcementsRow" type="HBoxContainer" parent="VBoxContainer/TopRow/StatsVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 4
+alignment = 2
+
+[node name="Value" type="Label" parent="VBoxContainer/TopRow/StatsVBox/ReinforcementsRow"]
+custom_minimum_size = Vector2(26, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 25
+text = "0"
+horizontal_alignment = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/TopRow/StatsVBox/ReinforcementsRow"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("1_4crd3")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="TroopsRow" type="HBoxContainer" parent="VBoxContainer/TopRow/StatsVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 4
+alignment = 2
+
+[node name="Value" type="Label" parent="VBoxContainer/TopRow/StatsVBox/TroopsRow"]
+custom_minimum_size = Vector2(26, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 25
+text = "0"
+horizontal_alignment = 2
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/TopRow/StatsVBox/TroopsRow"]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+texture = ExtResource("1_a4wj1")
+expand_mode = 3
+stretch_mode = 5
+
+[node name="ColorDot" type="Control" parent="VBoxContainer/TopRow"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.75
+
+[node name="TurnGlow" type="Panel" parent="VBoxContainer/TopRow/ColorDot"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_turn_glow")
+
+[node name="Icon" type="TextureRect" parent="VBoxContainer/TopRow/ColorDot"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_centerpoint_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Nickname_Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 19
+text = "Player Nickname"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true

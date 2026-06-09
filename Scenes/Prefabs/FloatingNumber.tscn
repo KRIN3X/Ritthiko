@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://dcwlwht2h2nr"]
+
+[ext_resource type="Script" uid="uid://cpkwmidrcc6jw" path="res://Scripts/LabelFx.gd" id="1_768ob"]
+
+[node name="FloatingNumber" type="Label"]
+anchors_preset = -1
+anchor_left = 0.134896
+anchor_top = 0.0296296
+anchor_right = 0.157813
+anchor_bottom = 0.0824074
+text = "99"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_768ob")
+metadata/_edit_use_anchors_ = true

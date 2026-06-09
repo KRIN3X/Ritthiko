@@ -1,0 +1,299 @@
+[gd_scene load_steps=15 format=3 uid="uid://ub0jbxg8muio"]
+
+[ext_resource type="Script" uid="uid://3ydleilw24k1" path="res://Scripts/ConfirmationModal.gd" id="1_8nsal"]
+[ext_resource type="Script" uid="uid://cooe5jb7s510r" path="res://Scripts/CenterPoint.gd" id="2_6fjmj"]
+[ext_resource type="StyleBox" uid="uid://bleb0cia8y0v" path="res://Resources/Themes/military_style_box_flat.tres" id="2_vnjna"]
+[ext_resource type="Texture2D" uid="uid://d2cueuia2fo4a" path="res://Resources/Icons/invertedIcon.png" id="3_lyouu"]
+[ext_resource type="Texture2D" uid="uid://bung2fj4kht7h" path="res://Resources/Icons/left-arrow.png" id="4_ertj7"]
+[ext_resource type="Texture2D" uid="uid://bdhylvnm57lj6" path="res://Resources/Icons/plain-circle_45px.png" id="6_8qwkn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dn3bd"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cco2p"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_boao1"]
+bg_color = Color(1, 1, 1, 0.803922)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ndg63"]
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.819608, 0.576471, 0.372549, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+expand_margin_left = 5.0
+expand_margin_top = 5.0
+expand_margin_right = 5.0
+expand_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_amobg"]
+bg_color = Color(0.34902, 0.498039, 0.431373, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouj2b"]
+bg_color = Color(0.34902, 0.498039, 0.431373, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o17l5"]
+bg_color = Color(0.776471, 0.258824, 0.145098, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t0omu"]
+bg_color = Color(0.776471, 0.258824, 0.145098, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[node name="Confirmation_Modal_Panel" type="Panel" node_paths=PackedStringArray("value_display_label", "slider")]
+self_modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8nsal")
+value_display_label = NodePath("CenterContainer/MarginContainer/VBoxContainer/HSplitContainer2/Value_Label")
+slider = NodePath("CenterContainer/MarginContainer/VBoxContainer/HSplitContainer2/HSlider")
+
+[node name="Blocker_Panel" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0.184314)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="Panel" parent="CenterContainer"]
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 2
+theme_override_styles/panel = ExtResource("2_vnjna")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/MarginContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="CenterContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_dn3bd")
+
+[node name="source_CenterPoint_placeHolder" type="Panel" parent="CenterContainer/MarginContainer/VBoxContainer/Panel" node_paths=PackedStringArray("ConnectedPoints")]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+anchor_left = 0.246
+anchor_top = -0.120378
+anchor_right = 0.376
+anchor_bottom = 0.0962886
+offset_top = 16.0
+offset_bottom = 81.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_cco2p")
+script = ExtResource("2_6fjmj")
+ConnectedPoints = [null, null, null, null]
+metadata/_edit_use_anchors_ = true
+
+[node name="OwnerIcon_TextureRect" type="TextureRect" parent="CenterContainer/MarginContainer/VBoxContainer/Panel/source_CenterPoint_placeHolder"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_lyouu")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TroopCount_Label" type="Label" parent="CenterContainer/MarginContainer/VBoxContainer/Panel/source_CenterPoint_placeHolder"]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.592593
+anchor_top = 0.551724
+anchor_right = 1.05556
+anchor_bottom = 1.05172
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_boao1")
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="CenterContainer/MarginContainer/VBoxContainer/Panel/source_CenterPoint_placeHolder"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="Arrow_TextureRect" type="TextureRect" parent="CenterContainer/MarginContainer/VBoxContainer/Panel"]
+custom_minimum_size = Vector2(70, 70)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.434
+anchor_top = -0.123711
+anchor_right = 0.574
+anchor_bottom = 0.109622
+offset_top = 15.0
+offset_bottom = 85.0
+texture = ExtResource("4_ertj7")
+expand_mode = 1
+stretch_mode = 4
+flip_h = true
+metadata/_edit_use_anchors_ = true
+
+[node name="target_CenterPoint_placeHolder" type="Panel" parent="CenterContainer/MarginContainer/VBoxContainer/Panel" node_paths=PackedStringArray("ConnectedPoints")]
+custom_minimum_size = Vector2(65, 65)
+layout_mode = 2
+anchor_left = 0.614
+anchor_top = -0.120378
+anchor_right = 0.744
+anchor_bottom = 0.0962886
+offset_top = 16.0
+offset_bottom = 81.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_cco2p")
+script = ExtResource("2_6fjmj")
+ConnectedPoints = [null, null, null, null]
+metadata/_edit_use_anchors_ = true
+
+[node name="OwnerIcon_TextureRect" type="TextureRect" parent="CenterContainer/MarginContainer/VBoxContainer/Panel/target_CenterPoint_placeHolder"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_lyouu")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TroopCount_Label" type="Label" parent="CenterContainer/MarginContainer/VBoxContainer/Panel/target_CenterPoint_placeHolder"]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.592593
+anchor_top = 0.551724
+anchor_right = 1.05556
+anchor_bottom = 1.05172
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_boao1")
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Button" type="Button" parent="CenterContainer/MarginContainer/VBoxContainer/Panel/target_CenterPoint_placeHolder"]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="HSplitContainer2" type="HSplitContainer" parent="CenterContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.6
+collapsed = true
+dragger_visibility = 2
+
+[node name="Value_Label" type="Label" parent="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer2"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0.576471, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 45
+text = "999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+size_flags_stretch_ratio = 2.36
+theme_override_icons/grabber = ExtResource("6_8qwkn")
+theme_override_icons/grabber_highlight = ExtResource("6_8qwkn")
+theme_override_icons/grabber_disabled = ExtResource("6_8qwkn")
+theme_override_styles/slider = SubResource("StyleBoxFlat_ndg63")
+value = 50.0
+
+[node name="HSplitContainer" type="HSplitContainer" parent="CenterContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.72
+theme_override_constants/separation = 5
+split_offset = 10
+collapsed = true
+dragger_visibility = 1
+
+[node name="Left_Button" type="Button" parent="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/pressed = SubResource("StyleBoxFlat_amobg")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ouj2b")
+text = "CONFIRM"
+
+[node name="Right_Button" type="Button" parent="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/pressed = SubResource("StyleBoxFlat_o17l5")
+theme_override_styles/normal = SubResource("StyleBoxFlat_t0omu")
+text = "Cancel"
+
+[connection signal="value_changed" from="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer2/HSlider" to="." method="on_value_changed"]
+[connection signal="pressed" from="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer/Left_Button" to="." method="_on_left_button_pressed"]
+[connection signal="pressed" from="CenterContainer/MarginContainer/VBoxContainer/HSplitContainer/Right_Button" to="." method="_on_right_button_pressed"]
